@@ -12,8 +12,8 @@ const genAI = new GoogleGenerativeAI(API_KEY);
  */
 export async function generateIssueAnalysis(issue) {
   try {
-    // Use Gemini Flash 2.0 model
-    const model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash' });
+    // Use Gemini Flash 3.0 model
+    const model = genAI.getGenerativeModel({ model: 'gemini-3.0-flash' });
 
     const prompt = `Analyze this GitHub issue and provide:
 1. A one-liner summary (max 100 characters) of what needs to be done
