@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Disable secrets scanning for client-side environment variables
+# These are intentionally exposed in the client bundle
+[build.environment]
+  SECRETS_SCAN_SMART_DETECTION_ENABLED = "false"
+
+# Alternative: specify which values to omit from scanning
+# Uncomment if you prefer to only omit specific patterns
+# [build.environment]
+#   SECRETS_SCAN_SMART_DETECTION_OMIT_VALUES = "AIza"
